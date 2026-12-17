@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- CÂU 1: Thêm thẻ meta viewport (width=device-width, initial-scale=1.0)
+       và thẻ title với nội dung "Trung tâm Đào tạo CNTT" -->
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #f4f6f8;
+      }
+      nav {
+        background: #1f4e79;
+        padding: 12px 24px;
+      }
+      nav a {
+        color: #fff;
+        margin-right: 16px;
+        text-decoration: none;
+      }
+      .container {
+        max-width: 800px;
+        margin: 24px auto;
+        background: #fff;
+        padding: 24px;
+        border-radius: 8px;
+      }
+      img {
+        display: block;
+        width: 200px;
+        height: 80px;
+        margin-bottom: 16px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid #ccc;
+        padding: 8px;
+        text-align: left;
+      }
+      th {
+        background: #e8eef5;
+      }
+      .field {
+        display: flex;
+        align-items: center;
+        margin-top: 14px;
+      }
+      .field label {
+        width: 122px;
+        flex-shrink: 0;
+      }
+      .field input,
+      .field select {
+        box-sizing: border-box;
+        width: 340px;
+        height: 34px;
+        padding: 6px 8px;
+        border: 1px solid #767676;
+        border-radius: 2px;
+        font: inherit;
+        font-size: 16px;
+        background: #fff;
+      }
+      .btn {
+        background: #1f4e79;
+        color: #fff;
+        border: none;
+        padding: 8px 16px;
+        border-radius: 4px;
+        cursor: pointer;
+        margin-top: 16px;
+      }
+      footer {
+        text-align: center;
+        color: #666;
+        padding: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- CÂU 2: Thêm vào thẻ nav bên dưới 3 liên kết:
+       "Trang chủ" (#home), "Khóa học" (#courses), "Đăng ký" (#register) -->
+    <nav>
+      <a>Trang chủ</a>
+      <a>Khóa học</a>
+      <a>Đăng ký</a>
+    </nav>
+    <!-- Khung nội dung chính đã có sẵn định dạng, chỉ cần thêm nội dung bên trong -->
+    <div class="container" id="home">
+      <!-- CÂU 3: Thêm ảnh có đường dẫn "logo.png", thuộc tính alt phù hợp -->
+      <img src="logo.png" alt="Logo Trung tâm Đào tạo CNTT" />
+
+      <!-- CÂU 3 (tiếp): Thêm thẻ h1 với nội dung "Trung tâm Đào tạo CNTT"
+         và một đoạn văn p mô tả ngắn về trung tâm (1–2 câu) -->
+      <h1>Trung tâm Đào CNTT</h1>
+      Trung tâm chuyên đào tạo lập trình,quản trị hệ thống và an toàn thông tin
+      <section id="courses">
+        <h2>Danh sách khóa học</h2>
+        <!-- CÂU 4: Hoàn thành bảng dữ liệu gồm:
+           - thead: 3 cột "Mã khóa", "Tên khóa học", "Thời lượng"
+           - tbody: 3 dòng dữ liệu tùy chọn -->
+        <table>
+          thead>
+            <tr>
+              <th>Mã khóa</th>
+              <th>Tên khóa học</th>
+              <th>Thời lượng</th>
+            </tth>
+          <tbody>
+            <tr>
+              <td>html01</td>
+              <td>html và css cơ bản</td>
+              <td>40 giờ</td>
+            </tr>
+            <tr>
+              <td>js01</td>
+              <td>javascript nâng cao</td>
+              <td>60 giờ</td>
+            </tr> 
+            <tr>
+              <td>py01</td>
+              <td>python cơ bản</td>
+              <td>50 giờ</td>
+          </tbody>
+        </table>
+
+        <!-- CÂU 5: Thêm liên kết "Xem thêm" dẫn tới https://example.com, mở trong tab mới -->
+      </section>
+
+      <section id="register">
+        <h2>Đăng ký học</h2>
+        <form>
+          <!-- Hàng 1: Thêm label "Họ và tên" và ô input kiểu text, bắt buộc (required) -->
+          <div class="field"></div>
+
+          <!-- Hàng 2: Thêm label "Email" và ô input kiểu email, bắt buộc (required) -->
+          <div class="field"></div>
+
+          <!-- Hàng 3: Thêm label "Khóa học:" và thẻ select
+             có 3 lựa chọn lấy từ bảng ở Câu 4 (đầu tiên là dòng "-- Chọn khóa học --") -->
+          <div class="field"></div>
+
+          <!-- Thêm nút gửi có class "btn" và nội dung "Đăng ký" -->
+        </form>
+      </section>
+    </div>
+
+    <footer>
+      <!-- CÂU 6: Thêm nội dung bản quyền: "© 2026 Trung tâm Đào tạo CNTT" -->
+    </footer>
+  </body>
+</html>
